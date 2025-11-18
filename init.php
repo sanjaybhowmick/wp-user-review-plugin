@@ -148,13 +148,13 @@ function ctp_submit_review() {
 add_action('admin_menu', 'ctp_admin_menu');
 function ctp_admin_menu() {
     add_menu_page(
-        'reviews',
-        'reviews',
+        'Reviews',
+        'Reviews',
         'manage_options',
         'ctp-reviews',
         'ctp_admin_page',
-        'dashicons-review',
-        20
+        'dashicons-star-filled',
+        21
     );
 }
 
@@ -191,7 +191,7 @@ function ctp_admin_page() {
     $reviews = $wpdb->get_results("SELECT * FROM $table_name ORDER BY created_at DESC");
     ?>
     <div class="wrap">
-        <h1>review Management</h1>
+        <h1>Review Management</h1>
         <table class="wp-list-table widefat fixed striped">
             <thead>
                 <tr>
